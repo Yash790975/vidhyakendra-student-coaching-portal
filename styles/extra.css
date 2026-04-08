@@ -1,0 +1,16 @@
+
+.nav-profile:hover .nav-profile-name{
+  color: white !important; 
+}
+
+.nav-profile:hover{
+  color: white !important;
+}
+
+.nav-profile:hover .drop-btn{
+  color: white !important;
+}
+
+/* .nav-profile-name:hover{
+  color: white !important; 
+} */
