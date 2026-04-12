@@ -340,8 +340,8 @@ export default function DashboardPage() {
       <div className="relative overflow-hidden rounded-lg sm:rounded-xl border border-border shadow-lg">
         <div className="absolute inset-0">
           <img src="/school-building.jpg" alt="School" className="w-full h-full object-cover" />
-          {/* <div className="absolute inset-0 bg-gradient-to-r from-primary/95 via-primary/90 to-secondary/95 backdrop-blur-[2px]" /> */}
-          <div className="absolute inset-0 bg-gradient-to-r from-[#f97316]  via-[#f7a14a] via-[#3b82f6] via-[#3b82f6] to-[#0693d4] backdrop-blur-[2px]" />
+          <div className="absolute inset-0 bg-gradient-to-r from-primary/95 via-primary/90 to-secondary/95 backdrop-blur-[2px]" />
+          {/* <div className="absolute inset-0 bg-gradient-to-r from-[#f97316]  via-[#f7a14a] via-[#3b82f6] via-[#3b82f6] to-[#0693d4] backdrop-blur-[2px]" /> */}
         </div>
         <div className="relative z-10 p-3 sm:p-4 md:p-6">
           <div className="flex flex-col gap-3 sm:gap-4">
